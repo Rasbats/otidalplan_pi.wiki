@@ -26,5 +26,13 @@ In the list of available plugins:
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/2.png)
 
-Ready to use:
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/3.png)
+
+Ready to use:
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/4.png)
+
+And in the toolbar:
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/5.png)
+
+Showing the plugin dialog:
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/6.png)
