@@ -24,5 +24,7 @@ The plugin is available in the Beta catalog of the plugin manager. After install
 In the list of available plugins:
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/1.png)
 
-Ready to use:
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/2.png)
+
+Ready to use:
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/3.png)
