@@ -4,7 +4,7 @@
 
 ## Aim
 
-Estimate positions along a route using data from tidal current harmonics.
+Estimate positions along a route and final ETA using data from tidal current harmonics.
 
 ## References
 
@@ -15,7 +15,7 @@ For the initial download an Internet connection is needed. The plugin tarball ca
 
 ## 1. What the plugin does
 
-Set and rate of the tidal current is used to calculate EP positions along a route. Courses to steer and speeds made good are also available. This allows better estimates of ETA.
+Set and rate of the tidal current from tidal current harmonics is used to calculate EP positions along a route and a final ETA. Courses to steer and speeds made good are available. Starting at different times the ETA for these departure times can be compared. This takes into account the different tidal currents likely to be experienced.
 
 ## 2. Install
 
