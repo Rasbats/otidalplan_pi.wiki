@@ -56,6 +56,36 @@ Showing the plugin dialog:
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/11.png)
 
+### Information Available
 
+## Summary
+
+Available from the menu:
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/12.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/13.png)
+
+## Route Table
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/14.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/15.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/16.png)
+
+### Options
+
+## GPX file
+
+A GPX file of the EP route can be created at the same time as the new route is calculated. Tick the box to allow this.
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/17.png)
+
+The GPX can be imported into OpenCPN using the Route and Mark Manager
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/18.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/19.png)
 
 
