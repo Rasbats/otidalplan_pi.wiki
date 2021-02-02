@@ -38,3 +38,24 @@ And in the toolbar:
 
 Showing the plugin dialog:
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/6.png)
+
+## Basic method
+1. Attach the tidal current stations for the planned route. This is based on DR positions and the maximum distance from the station.
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/7.png)
+
+2. Enter the name for the route containing the EP. Tick the box to show the calculated route.
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/8.png)
+
+3. Calculate the ETA. This creates a new route containing the EP positions.
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/9.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/10.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/11.png)
+
+
+
+
