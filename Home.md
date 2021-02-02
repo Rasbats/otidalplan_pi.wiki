@@ -88,4 +88,16 @@ The GPX can be imported into OpenCPN using the Route and Mark Manager
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/19.png)
 
+## Tidal current harmonics
 
+The harmonics installed with OpenCPN may not cover the area you are navigating. Another set of harmonics can be used by selecting the folder containing HARMONIC.idx.
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/20.png)
+
+## Adjust accuracy
+
+The tidal current stations associated with a route are used based on DR and maximum distance from that DR. By adjusting these two parameters greater accuracy may be achieved.
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/21.png)
+
+## Use different departure times.
