@@ -22,19 +22,19 @@ Set and rate of the tidal current from tidal current harmonics is used to calcul
 The plugin is available in the Beta catalog of the plugin manager. After installation the otidalplan plugin is added to the list and can be enabled. 
 
 In the list of available plugins:
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/1.png)
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/1.png)
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/2.png)
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/2.png)
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/3.png)
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/3.png)
 
 Ready to use:
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/4.png)
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/4.png)
 
 And in the toolbar:
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/5.png)
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/5.png)
 
 Showing the plugin dialog:
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/images/6.png)
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/6.png)
