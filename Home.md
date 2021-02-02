@@ -74,7 +74,7 @@ Available from the menu:
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/16.png)
 
-### Options
+# Options
 
 ## GPX file
 
