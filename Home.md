@@ -101,3 +101,9 @@ The tidal current stations associated with a route are used based on DR and maxi
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/21.png)
 
 ## Use different departure times.
+
+Bugs at the moment!
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/21.png)
+
+![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/21.png)
