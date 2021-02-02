@@ -44,9 +44,9 @@ Showing the plugin dialog:
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/7.png)
 
-2. Enter the name for the route containing the EP. Tick the box to show the calculated route.
-
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/8.png)
+
+2. Enter the name for the route containing the EP. Tick the box to show the calculated route.
 
 3. Calculate the ETA. This creates a new route containing the EP positions.
 
