@@ -104,6 +104,12 @@ The tidal current stations associated with a route are used based on DR and maxi
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/22.png)
 
+The Summary table from the menu shows the effect of using different departure times:
+
+
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/24.png)
+
+Route with EP positions can be charted from the list of routes:
+
 
 ![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/23.png)
