@@ -22,39 +22,40 @@ Set and rate of the tidal current from tidal current harmonics is used to calcul
 The plugin is available in the Beta catalog of the plugin manager. After installation the otidalplan plugin is added to the list and can be enabled. 
 
 In the list of available plugins:
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/1.png)
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/2.png)
+[[/images/1.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/3.png)
+[[/images/2.png|ALT TEXT]]
+
+[[/images/3.png|ALT TEXT]]
 
 Ready to use:
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/4.png)
+[[/images/4.png|ALT TEXT]]
 
 And in the toolbar:
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/5.png)
+[[/images/5.png|ALT TEXT]]
 
 Showing the plugin dialog:
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/6.png)
+[[/images/6.png|ALT TEXT]]
 
 ## Basic method
 1. Attach the tidal current stations for the planned route. This is based on DR positions and the maximum distance from the station.
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/7.png)
+[[/images/7.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/8.png)
+[[/images/8.png|ALT TEXT]]
 
 2. Enter the name for the route containing the EP. Tick the box to show the calculated route.
 
 3. Calculate the ETA. This creates a new route containing the EP positions.
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/9.png)
+[[/images/9.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/10.png)
+[[/images/10.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/11.png)
+[[/images/11.png|ALT TEXT]]
 
 ### Information Available
 
@@ -62,17 +63,17 @@ Showing the plugin dialog:
 
 Available from the menu:
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/12.png)
+[[/images/12.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/13.png)
+[[/images/13.png|ALT TEXT]]
 
 ## Route Table
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/14.png)
+[[/images/14.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/15.png)
+[[/images/15.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/16.png)
+[[/images/16.png|ALT TEXT]]
 
 # Options
 
@@ -80,36 +81,34 @@ Available from the menu:
 
 A GPX file of the EP route can be created at the same time as the new route is calculated. Tick the box to allow this.
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/17.png)
+[[/images/17.png|ALT TEXT]]
 
 The GPX can be imported into OpenCPN using the Route and Mark Manager
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/18.png)
+[[/images/18.png|ALT TEXT]]
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/19.png)
+[[/images/19.png|ALT TEXT]]
 
 ## Tidal current harmonics
 
 The harmonics installed with OpenCPN may not cover the area you are navigating. Another set of harmonics can be used by selecting the folder containing HARMONIC.idx.
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/20.png)
+[[/images/20.png|ALT TEXT]]
 
 ## Adjust accuracy
 
 The tidal current stations associated with a route are used based on DR and maximum distance from that DR. By adjusting these two parameters greater accuracy may be achieved.
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/21.png)
+[[/images/21.png|ALT TEXT]]
 
 ## Use different departure times
 
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/22.png)
+[[/images/22.png|ALT TEXT]]
 
 The Summary table from the menu shows the effect of using different departure times:
 
-
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/24.png)
+[[/images/24.png|ALT TEXT]]
 
 Route with EP positions can be charted from the list of routes:
 
-
-![0](https://github.com/Rasbats/otidalplan_pi/blob/master/docs/images/23.png)
+[[/images/23.png|ALT TEXT]]
