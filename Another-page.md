@@ -1,0 +1,1 @@
+This page is for testing import to asciidoc from a github wiki.
